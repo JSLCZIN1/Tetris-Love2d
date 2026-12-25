@@ -1,4 +1,4 @@
-# 🎮 Tetris Love2D
+# Tetris Love2D
 
 Protótipo de **Tetris** desenvolvido em **Lua** usando o framework **LÖVE (Love2D)**.  
 Projeto criado com foco em aprendizado, estruturação de código e lógica de jogos 2D.
@@ -7,7 +7,7 @@ Projeto criado com foco em aprendizado, estruturação de código e lógica de j
 
 ---
 
-## 🧠 Sobre o projeto
+## Sobre o projeto
 
 Este jogo foi criado como um experimento para:
 - Estudar a lógica do Tetris
@@ -23,7 +23,7 @@ O jogo conta com:
 
 ---
 
-## 🛠️ Tecnologias usadas
+##  Tecnologias usadas
 
 - **Lua**
 - **LÖVE 2D**
@@ -31,12 +31,12 @@ O jogo conta com:
 
 ---
 
-## ▶️ Como rodar o jogo
+##  Como rodar o jogo
 
-### 1️⃣ Instale o LÖVE
+### Instale o LÖVE
 Baixe em:  
 👉 https://love2d.org/
 
-### 2️⃣ Clone o repositório
+### Clone o repositório
 ```bash
 git clone git@github.com:JSLCZIN1/Tetris-Love2d.git
